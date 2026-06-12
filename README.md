@@ -1,4 +1,4 @@
-# Analisis Mendalam, Implementasi, dan Perbandingan: BST vs B-Tree
+BST & B-Tree
 
 Dokumen ini menyajikan pembahasan komprehensif mengenai struktur data Binary Search Tree (BST) dan B-Tree, lengkap dengan kode program implementasi dalam C++ serta tabel analisis komparatif di akhir dokumen.
 
